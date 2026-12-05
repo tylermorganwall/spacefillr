@@ -6,20 +6,20 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Space-Filling Random and Quasi-Random Sequences • spacefillr</title>
-<!-- jquery --><script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script><!-- Bootstrap --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha256-bZLfwXAP04zRMK2BjiO8iu9pf4FbLqX6zitd+tIvLhE=" crossorigin="anonymous">
+<!-- jquery --><script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><!-- Bootstrap --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha256-bZLfwXAP04zRMK2BjiO8iu9pf4FbLqX6zitd+tIvLhE=" crossorigin="anonymous">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha256-nuL8/2cJ5NDSSwnKD8VqreErSWHtnEP9E7AySL+1ev4=" crossorigin="anonymous"></script><!-- bootstrap-toc --><link rel="stylesheet" href="bootstrap-toc.css">
 <script src="bootstrap-toc.js"></script><!-- Font Awesome icons --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/all.min.css" integrity="sha256-mmgLkCYLUQbXn0B1SRqzHar6dCnv9oZFPEC1g1cwlkk=" crossorigin="anonymous">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.12.1/css/v4-shims.min.css" integrity="sha256-wZjR52fzng1pJHwx4aV2AO3yyTOXrcDW7jBpJtTwVxw=" crossorigin="anonymous">
 <!-- clipboard.js --><script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" crossorigin="anonymous"></script><!-- headroom.js --><script src="https://cdnjs.cloudflare.com/ajax/libs/headroom/0.11.0/headroom.min.js" integrity="sha256-AsUX4SJE1+yuDu5+mAVzJbuYNPHj/WroHuZ8Ir/CkE0=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/headroom/0.11.0/jQuery.headroom.min.js" integrity="sha256-ZX/yNShbjqsohH1k95liqY9Gd8uOiE1S4vZc+9KQ1K4=" crossorigin="anonymous"></script><!-- pkgdown --><link href="pkgdown.css" rel="stylesheet">
 <script src="pkgdown.js"></script><meta property="og:title" content="Space-Filling Random and Quasi-Random Sequences">
-<meta property="og:description" content='Generates random and quasi-random space-filling sequences. Supports the following sequences: Halton, Sobol, Owen-scrambled Sobol,  Owen-scrambled Sobol with errors distributed as blue noise, progressive jittered, progressive multi-jittered (PMJ), PMJ with blue noise, PMJ02, and PMJ02 with blue noise. Includes a C++ API. Methods derived from "Constructing Sobol sequences with better two-dimensional projections" (2012) &lt;doi:10.1137/070709359&gt; S. Joe and F. Y. Kuo, "Progressive Multi-Jittered Sample Sequences" (2018) &lt;https://graphics.pixar.com/library/ProgressiveMultiJitteredSampling/paper.pdf&gt; Christensen, P., Kensler, A. and Kilpatrick, C., and "A Low-Discrepancy Sampler that Distributes Monte Carlo Errors as a Blue Noise in Screen Space" (2019) E. Heitz, B. Laurent, O. Victor, C. David and I. Jean-Claude, &lt;doi:10.1145/3306307.3328191&gt;. '>
+<meta property="og:description" content='Generates random and quasi-random space-filling sequences. Supports the following sequences: Halton, Sobol, Owen-scrambled Sobol, Owen-scrambled Sobol with errors distributed as blue noise, progressive jittered, progressive multi-jittered (PMJ), PMJ with blue noise, PMJ02, and PMJ02 with blue noise. Includes a C++ API. Methods derived from "Constructing Sobol sequences with better two-dimensional projections" (2012) &lt;doi:10.1137/070709359&gt; S. Joe and F. Y. Kuo, "Progressive Multi-Jittered Sample Sequences" (2018) &lt;https://graphics.pixar.com/library/ProgressiveMultiJitteredSampling/paper.pdf&gt; Christensen, P., Kensler, A. and Kilpatrick, C., and "A Low-Discrepancy Sampler that Distributes Monte Carlo Errors as a Blue Noise in Screen Space" (2019) E. Heitz, B. Laurent, O. Victor, C. David and I. Jean-Claude, &lt;doi:10.1145/3306307.3328191&gt;.'>
 <!-- mathjax --><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js" integrity="sha256-nvJJv9wWKEm88qvoQl9ekL2J+k/RWIsaSScxxlsrv8k=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/config/TeX-AMS-MML_HTMLorMML.js" integrity="sha256-84DKXVJXs0/F8OTMzX4UR909+jtl4G7SPypPavF+GfA=" crossorigin="anonymous"></script><!--[if lt IE 9]>
 <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
 <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
 <![endif]-->
 </head>
 <body data-spy="scroll" data-target="#toc">
-    
+
 
     <div class="container template-home">
       <header><div class="navbar navbar-default navbar-fixed-top" role="navigation">
@@ -33,7 +33,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="index.html">spacefillr</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.3.2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.4.0</span>
       </span>
     </div>
 
@@ -42,12 +42,15 @@
 <li>
   <a href="reference/index.html">Reference</a>
 </li>
+<li>
+  <a href="coverage/index.html">Coverage</a>
+</li>
       </ul>
 <ul class="nav navbar-nav navbar-right">
 <li>
   <a href="https://github.com/tylermorganwall/spacefillr/" class="external-link">
     <span class="fab fa-github fa-lg"></span>
-     
+
   </a>
 </li>
       </ul>
@@ -58,21 +61,23 @@
 </div>
 <!--/.navbar -->
 
-      
+
 
       </header><div class="row">
   <div class="contents col-md-9">
 <div class="section level1">
 <div class="page-header"><h1 id="spacefillr">spacefillr<a class="anchor" aria-label="anchor" href="#spacefillr"></a>
 </h1></div>
+<p><a href="https://tylermorganwall.github.io/spacefillr/coverage/"><img src="https://tylermorganwall.github.io/spacefillr/coverage/coverage.svg" alt="Test coverage"></a></p>
 <!-- badges: start -->
+
 <p>spacefillr is a package for generating random and quasi-random space-filling sequences. Supports the following sequences: ‘Halton’, ‘Sobol’, ‘Owen’-scrambled ‘Sobol’, ‘Owen’-scrambled ‘Sobol’ with errors distributed as blue noise, progressive jittered, progressive multi-jittered (‘PMJ’), ‘PMJ’ with blue noise, ‘PMJ02’, and ‘PMJ02’ with blue noise. Includes a ‘C++’ ‘API’. Methods derived from “Constructing Sobol sequences with better two-dimensional projections” (2012) S. Joe and F. Y. Kuo, and “Progressive Multi‐Jittered Sample Sequences” (2018) Christensen, P., Kensler, A. and Kilpatrick, C, and “A Low-Discrepancy Sampler that Distributes Monte Carlo Errors as a Blue Noise in Screen Space” (2019) E. Heitz, B. Laurent, O. Victor, C. David and I. Jean-Claude.</p>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
 </h2>
 <p>You can install the released version of spacefillr from Github with the following:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"tylermorganwall/spacefillr"</span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu">remotes</span><span class="fu">::</span><span class="fu">install_github</span><span class="op">(</span><span class="st">"tylermorganwall/spacefillr"</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="example">Example<a class="anchor" aria-label="anchor" href="#example"></a>
@@ -100,7 +105,12 @@
 <span></span>
 <span><span class="fu">ggplot</span><span class="op">(</span><span class="va">results_rand_convergence</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu">geom_hline</span><span class="op">(</span>yintercept <span class="op">=</span> <span class="va">pi</span>, alpha<span class="op">=</span><span class="fl">0.25</span>,color<span class="op">=</span><span class="st">"black"</span>,size<span class="op">=</span><span class="fl">2</span><span class="op">)</span> <span class="op">+</span></span>
-<span>  <span class="fu">geom_line</span><span class="op">(</span><span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
+<span>  <span class="fu">geom_line</span><span class="op">(</span><span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span><span class="op">)</span></span>
+<span><span class="co">#&gt; Warning: Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.</span></span>
+<span><span class="co">#&gt; ℹ Please use `linewidth` instead.</span></span>
+<span><span class="co">#&gt; This warning is displayed once every 8 hours.</span></span>
+<span><span class="co">#&gt; Call `lifecycle::last_lifecycle_warnings()` to see where this warning was</span></span>
+<span><span class="co">#&gt; generated.</span></span></code></pre></div>
 <p><img src="reference/figures/README-convergence1-1.png" width="100%"></p>
 <p>Uniform random numbers, however, have poor convergence properties. We can do better by using spacefillr to generate sequences that are more evenly distributed throughout space, which helps these Monte Carlo integrals converge more quickly.</p>
 <p>We’ll first start with a Halton sequence:</p>
@@ -123,7 +133,7 @@
 <span>  <span class="fu">mutate</span><span class="op">(</span>pi_estimate <span class="op">=</span> <span class="fl">4</span><span class="op">*</span><span class="fu"><a href="https://rdrr.io/r/base/cumsum.html" class="external-link">cumsum</a></span><span class="op">(</span><span class="va">inside</span><span class="op">)</span><span class="op">/</span><span class="va">iteration</span><span class="op">)</span> </span>
 <span></span>
 <span><span class="fu">ggplot</span><span class="op">(</span><span class="op">)</span> <span class="op">+</span></span>
-<span>  <span class="fu">geom_hline</span><span class="op">(</span>yintercept <span class="op">=</span> <span class="va">pi</span>, alpha<span class="op">=</span><span class="fl">0.25</span>,color<span class="op">=</span><span class="st">"black"</span>,size<span class="op">=</span><span class="fl">2</span><span class="op">)</span> <span class="op">+</span></span>
+<span>  <span class="fu">geom_hline</span><span class="op">(</span>yintercept <span class="op">=</span> <span class="va">pi</span>, alpha<span class="op">=</span><span class="fl">0.25</span>,color<span class="op">=</span><span class="st">"black"</span>,linewidth<span class="op">=</span><span class="fl">2</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu">geom_line</span><span class="op">(</span>data<span class="op">=</span><span class="va">results_rand_convergence</span>,<span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span>, color<span class="op">=</span><span class="st">"red"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu">geom_line</span><span class="op">(</span>data<span class="op">=</span><span class="va">results_halton_convergence</span>,<span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span>, color<span class="op">=</span><span class="st">"black"</span><span class="op">)</span></span></code></pre></div>
 <p><img src="reference/figures/README-convergence2-1.png" width="100%"></p>
@@ -145,7 +155,7 @@
 <span>  <span class="fu">mutate</span><span class="op">(</span>pi_estimate <span class="op">=</span> <span class="fl">4</span><span class="op">*</span><span class="fu"><a href="https://rdrr.io/r/base/cumsum.html" class="external-link">cumsum</a></span><span class="op">(</span><span class="va">inside</span><span class="op">)</span><span class="op">/</span><span class="va">iteration</span><span class="op">)</span> </span>
 <span></span>
 <span><span class="fu">ggplot</span><span class="op">(</span><span class="op">)</span> <span class="op">+</span></span>
-<span>  <span class="fu">geom_hline</span><span class="op">(</span>yintercept <span class="op">=</span> <span class="va">pi</span>, alpha<span class="op">=</span><span class="fl">0.25</span>,color<span class="op">=</span><span class="st">"black"</span>,size<span class="op">=</span><span class="fl">2</span><span class="op">)</span> <span class="op">+</span></span>
+<span>  <span class="fu">geom_hline</span><span class="op">(</span>yintercept <span class="op">=</span> <span class="va">pi</span>, alpha<span class="op">=</span><span class="fl">0.25</span>,color<span class="op">=</span><span class="st">"black"</span>,linewidth<span class="op">=</span><span class="fl">2</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu">geom_line</span><span class="op">(</span>data<span class="op">=</span><span class="va">results_rand_convergence</span>,<span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span>, color<span class="op">=</span><span class="st">"red"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu">geom_line</span><span class="op">(</span>data<span class="op">=</span><span class="va">results_halton_convergence</span>,<span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span>, color<span class="op">=</span><span class="st">"black"</span><span class="op">)</span> <span class="op">+</span> </span>
 <span>  <span class="fu">geom_line</span><span class="op">(</span>data<span class="op">=</span><span class="va">results_owen_sobol_convergence</span>,<span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span>, color<span class="op">=</span><span class="st">"green"</span><span class="op">)</span> <span class="op">+</span></span>
@@ -169,13 +179,14 @@
 <span>  <span class="fu">mutate</span><span class="op">(</span>pi_estimate <span class="op">=</span> <span class="fl">4</span><span class="op">*</span><span class="fu"><a href="https://rdrr.io/r/base/cumsum.html" class="external-link">cumsum</a></span><span class="op">(</span><span class="va">inside</span><span class="op">)</span><span class="op">/</span><span class="va">iteration</span><span class="op">)</span> </span>
 <span></span>
 <span><span class="fu">ggplot</span><span class="op">(</span><span class="op">)</span> <span class="op">+</span></span>
-<span>  <span class="fu">geom_hline</span><span class="op">(</span>yintercept <span class="op">=</span> <span class="va">pi</span>, alpha<span class="op">=</span><span class="fl">0.25</span>,color<span class="op">=</span><span class="st">"black"</span>,size<span class="op">=</span><span class="fl">2</span><span class="op">)</span> <span class="op">+</span></span>
+<span>  <span class="fu">geom_hline</span><span class="op">(</span>yintercept <span class="op">=</span> <span class="va">pi</span>, alpha<span class="op">=</span><span class="fl">0.25</span>,color<span class="op">=</span><span class="st">"black"</span>,linewidth<span class="op">=</span><span class="fl">2</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu">geom_line</span><span class="op">(</span>data<span class="op">=</span><span class="va">results_owen_pmj02_convergence</span>,<span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span>, color<span class="op">=</span><span class="st">"purple"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu">geom_line</span><span class="op">(</span>data<span class="op">=</span><span class="va">results_owen_sobol_convergence</span>,<span class="fu">aes</span><span class="op">(</span>x<span class="op">=</span><span class="va">iteration</span>,y<span class="op">=</span><span class="va">pi_estimate</span><span class="op">)</span>, color<span class="op">=</span><span class="st">"green"</span><span class="op">)</span> <span class="op">+</span></span>
 <span>  <span class="fu">scale_y_continuous</span><span class="op">(</span>limits<span class="op">=</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">2.4</span>,<span class="fl">3.6</span><span class="op">)</span><span class="op">)</span></span>
-<span><span class="co">#&gt; Warning: Removed 2 row(s) containing missing values (geom_path).</span></span>
-<span></span>
-<span><span class="co">#&gt; Warning: Removed 2 row(s) containing missing values (geom_path).</span></span></code></pre></div>
+<span><span class="co">#&gt; Warning: Removed 2 rows containing missing values or values outside the scale range</span></span>
+<span><span class="co">#&gt; (`geom_line()`).</span></span>
+<span><span class="co">#&gt; Removed 2 rows containing missing values or values outside the scale range</span></span>
+<span><span class="co">#&gt; (`geom_line()`).</span></span></code></pre></div>
 <p><img src="reference/figures/README-convergence4-1.png" width="100%"></p>
 <p>An interesting properties of pmj02 sequences (absent from Sobol sequences) is that they can be generated with blue noise properties.</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
@@ -194,27 +205,27 @@
 <h2 id="c-api">C++ API<a class="anchor" aria-label="anchor" href="#c-api"></a>
 </h2>
 <p>This package also includes a C++ API for accessing Halton and Sobol sequences, which allows you to generate these sequences quickly in your C++ code. You can access a halton sequence by creating a Halton object:</p>
-<div class="sourceCode" id="cb11"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb11-1"><a href="#cb11-1"></a><span class="pp">#include </span><span class="im">"halton_sampler.h"</span></span>
-<span id="cb11-2"><a href="#cb11-2"></a></span>
-<span id="cb11-3"><a href="#cb11-3"></a>spacefillr::Halton_sampler hs;</span>
-<span id="cb11-4"><a href="#cb11-4"></a>hs.init_faure();</span>
-<span id="cb11-5"><a href="#cb11-5"></a><span class="co">//This generates the 10th value of the 2nd dimension of the Halton sequence</span></span>
-<span id="cb11-6"><a href="#cb11-6"></a><span class="dt">double</span> val = hs.sample(<span class="dv">10</span>,<span class="dv">2</span>);</span>
-<span id="cb11-7"><a href="#cb11-7"></a><span class="co">//This generates a 3D point in space</span></span>
-<span id="cb11-8"><a href="#cb11-8"></a><span class="dt">double</span> val[<span class="dv">3</span>] = {hs.sample(<span class="dv">1</span>,<span class="dv">1</span>), hs.sample(<span class="dv">1</span>,<span class="dv">2</span>), hs.sample(<span class="dv">1</span>,<span class="dv">3</span>)};</span></code></pre></div>
+<div class="sourceCode" id="cb11"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb11-1"><a href="#cb11-1" tabindex="-1"></a><span class="pp">#include </span><span class="im">"halton_sampler.h"</span></span>
+<span id="cb11-2"><a href="#cb11-2" tabindex="-1"></a></span>
+<span id="cb11-3"><a href="#cb11-3" tabindex="-1"></a>spacefillr<span class="op">::</span>Halton_sampler hs<span class="op">;</span></span>
+<span id="cb11-4"><a href="#cb11-4" tabindex="-1"></a>hs<span class="op">.</span>init_faure<span class="op">();</span></span>
+<span id="cb11-5"><a href="#cb11-5" tabindex="-1"></a><span class="co">//This generates the 10th value of the 2nd dimension of the Halton sequence</span></span>
+<span id="cb11-6"><a href="#cb11-6" tabindex="-1"></a><span class="dt">double</span> val <span class="op">=</span> hs<span class="op">.</span>sample<span class="op">(</span><span class="dv">10</span><span class="op">,</span><span class="dv">2</span><span class="op">);</span></span>
+<span id="cb11-7"><a href="#cb11-7" tabindex="-1"></a><span class="co">//This generates a 3D point in space</span></span>
+<span id="cb11-8"><a href="#cb11-8" tabindex="-1"></a><span class="dt">double</span> val<span class="op">[</span><span class="dv">3</span><span class="op">]</span> <span class="op">=</span> <span class="op">{</span>hs<span class="op">.</span>sample<span class="op">(</span><span class="dv">1</span><span class="op">,</span><span class="dv">1</span><span class="op">),</span> hs<span class="op">.</span>sample<span class="op">(</span><span class="dv">1</span><span class="op">,</span><span class="dv">2</span><span class="op">),</span> hs<span class="op">.</span>sample<span class="op">(</span><span class="dv">1</span><span class="op">,</span><span class="dv">3</span><span class="op">)};</span></span></code></pre></div>
 <p>To access Sobol values, call the following functions (no object is needed):</p>
-<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1"></a><span class="pp">#include </span><span class="im">"sobol.h"</span></span>
-<span id="cb12-2"><a href="#cb12-2"></a></span>
-<span id="cb12-3"><a href="#cb12-3"></a><span class="co">//Sobol, no Owen-scrambling: 1st value, 10th dimension</span></span>
-<span id="cb12-4"><a href="#cb12-4"></a><span class="dt">double</span> val1 = spacefillr::sobol_single(<span class="dv">1</span>, <span class="dv">10</span>)</span>
-<span id="cb12-5"><a href="#cb12-5"></a></span>
-<span id="cb12-6"><a href="#cb12-6"></a><span class="co">//Fast generator: 1st value, 10th dimension,  setting the random seed for that sequence to 1234</span></span>
-<span id="cb12-7"><a href="#cb12-7"></a><span class="dt">double</span> val3 = spacefillr::sobol_owen_single(<span class="dv">1</span>, <span class="dv">10</span>, <span class="dv">1234</span>)</span>
-<span id="cb12-8"><a href="#cb12-8"></a></span>
-<span id="cb12-9"><a href="#cb12-9"></a><span class="co">//This generates a 3D point in space</span></span>
-<span id="cb12-10"><a href="#cb12-10"></a><span class="dt">double</span> val[<span class="dv">3</span>] = {spacefillr::sobol_owen_single(<span class="dv">1</span>,<span class="dv">1</span>, <span class="dv">10</span>),</span>
-<span id="cb12-11"><a href="#cb12-11"></a>                 spacefillr::sobol_owen_single(<span class="dv">1</span>,<span class="dv">2</span>, <span class="dv">10</span>), </span>
-<span id="cb12-12"><a href="#cb12-12"></a>                 spacefillr::sobol_owen_single(<span class="dv">1</span>,<span class="dv">3</span>, <span class="dv">10</span>)};</span></code></pre></div>
+<div class="sourceCode" id="cb12"><pre class="sourceCode c"><code class="sourceCode c"><span id="cb12-1"><a href="#cb12-1" tabindex="-1"></a><span class="pp">#include </span><span class="im">"sobol.h"</span></span>
+<span id="cb12-2"><a href="#cb12-2" tabindex="-1"></a></span>
+<span id="cb12-3"><a href="#cb12-3" tabindex="-1"></a><span class="co">//Sobol, no Owen-scrambling: 1st value, 10th dimension</span></span>
+<span id="cb12-4"><a href="#cb12-4" tabindex="-1"></a><span class="dt">double</span> val1 <span class="op">=</span> spacefillr<span class="op">::</span>sobol_single<span class="op">(</span><span class="dv">1</span><span class="op">,</span> <span class="dv">10</span><span class="op">)</span></span>
+<span id="cb12-5"><a href="#cb12-5" tabindex="-1"></a></span>
+<span id="cb12-6"><a href="#cb12-6" tabindex="-1"></a><span class="co">//Fast generator: 1st value, 10th dimension,  setting the random seed for that sequence to 1234</span></span>
+<span id="cb12-7"><a href="#cb12-7" tabindex="-1"></a><span class="dt">double</span> val3 <span class="op">=</span> spacefillr<span class="op">::</span>sobol_owen_single<span class="op">(</span><span class="dv">1</span><span class="op">,</span> <span class="dv">10</span><span class="op">,</span> <span class="dv">1234</span><span class="op">)</span></span>
+<span id="cb12-8"><a href="#cb12-8" tabindex="-1"></a></span>
+<span id="cb12-9"><a href="#cb12-9" tabindex="-1"></a><span class="co">//This generates a 3D point in space</span></span>
+<span id="cb12-10"><a href="#cb12-10" tabindex="-1"></a><span class="dt">double</span> val<span class="op">[</span><span class="dv">3</span><span class="op">]</span> <span class="op">=</span> <span class="op">{</span>spacefillr<span class="op">::</span>sobol_owen_single<span class="op">(</span><span class="dv">1</span><span class="op">,</span><span class="dv">1</span><span class="op">,</span> <span class="dv">10</span><span class="op">),</span></span>
+<span id="cb12-11"><a href="#cb12-11" tabindex="-1"></a>                 spacefillr<span class="op">::</span>sobol_owen_single<span class="op">(</span><span class="dv">1</span><span class="op">,</span><span class="dv">2</span><span class="op">,</span> <span class="dv">10</span><span class="op">),</span> </span>
+<span id="cb12-12"><a href="#cb12-12" tabindex="-1"></a>                 spacefillr<span class="op">::</span>sobol_owen_single<span class="op">(</span><span class="dv">1</span><span class="op">,</span><span class="dv">3</span><span class="op">,</span> <span class="dv">10</span><span class="op">)};</span></span></code></pre></div>
 </div>
 </div>
   </div>
@@ -255,7 +266,7 @@
 <div class="developers">
 <h2 data-toc-skip>Developers</h2>
 <ul class="list-unstyled">
-<li>Tyler Morgan-Wall <br><small class="roles"> Author, copyright holder, maintainer </small> <a href="https://orcid.org/0000-0002-3131-3814" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a> </li>
+<li>Tyler Morgan-Wall <br><small class="roles"> Author, copyright holder, maintainer </small> <a href="https://orcid.org/0000-0002-3131-3814" target="orcid.widget" aria-label="ORCID" class="external-link"><span class="fab fa-orcid orcid" aria-hidden="true"></span></a>  </li>
 <li><a href="authors.html">More about authors...</a></li>
 </ul>
 </div>
@@ -265,6 +276,7 @@
 <ul class="list-unstyled">
 <li><a href="https://github.com/tylermorganwall/spacefillr/actions" class="external-link"><img src="https://github.com/tylermorganwall/spacefillr/workflows/R-CMD-check/badge.svg" alt="R build status"></a></li>
 <li><a href="https://github.com/tylermorganwall/spacefillr/actions" class="external-link"><img src="https://github.com/tylermorganwall/spacefillr/workflows/R-CMD-check/badge.svg" alt="R-CMD-check"></a></li>
+<li><a href="https://github.com/tylermorganwall/spacefillr/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/tylermorganwall/spacefillr/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
 </ul>
 </div>
 
@@ -279,16 +291,16 @@
 
 <div class="pkgdown">
   <p></p>
-<p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.0.6.</p>
+<p>Site built with <a href="https://pkgdown.r-lib.org/" class="external-link">pkgdown</a> 2.2.1.</p>
 </div>
 
       </footer>
 </div>
 
-  
 
 
-  
+
+
 
   </body>
 </html>
