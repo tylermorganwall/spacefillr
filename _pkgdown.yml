@@ -1,0 +1,9 @@
+url: https://tylermorganwall.github.io/spacefillr
+
+navbar:
+  structure:
+    left: [intro, reference, articles, tutorials, news, coverage]
+  components:
+    coverage:
+      text: Coverage
+      href: coverage/index.html

@@ -19,6 +19,8 @@ knitr::opts_chunk$set(
 
 # spacefillr
 
+[![Test coverage](https://tylermorganwall.github.io/spacefillr/coverage/coverage.svg)](https://tylermorganwall.github.io/spacefillr/coverage/)
+
 <!-- badges: start -->
 [![R build status](https://github.com/tylermorganwall/spacefillr/workflows/R-CMD-check/badge.svg)](https://github.com/tylermorganwall/spacefillr/actions)
 [![R-CMD-check](https://github.com/tylermorganwall/spacefillr/workflows/R-CMD-check/badge.svg)](https://github.com/tylermorganwall/spacefillr/actions)
