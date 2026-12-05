@@ -3,6 +3,8 @@
 
 # spacefillr
 
+[![Test coverage](https://tylermorganwall.github.io/spacefillr/coverage/coverage.svg)](https://tylermorganwall.github.io/spacefillr/coverage/)
+
 <!-- badges: start -->
 
 [![R build
